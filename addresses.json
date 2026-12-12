@@ -1,0 +1,309 @@
+{
+  "schema": "melega.contracts.v1",
+  "checkedAt": "2026-12-13",
+  "chains": {
+    "bsc": {
+      "chainId": 56,
+      "name": "BNB Smart Chain",
+      "explorer": "https://bscscan.com",
+      "nativeCurrency": "BNB",
+      "wrappedNative": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c"
+    },
+    "base": {
+      "chainId": 8453,
+      "name": "Base",
+      "explorer": "https://basescan.org",
+      "nativeCurrency": "ETH",
+      "wrappedNative": "0x4200000000000000000000000000000000000006"
+    },
+    "polygon": {
+      "chainId": 137,
+      "name": "Polygon",
+      "explorer": "https://polygonscan.com",
+      "nativeCurrency": "POL",
+      "wrappedNative": "0x0d500b1d8e8ef31e21c99d1db9a6444d3adf1270"
+    },
+    "ethereum": {
+      "chainId": 1,
+      "name": "Ethereum",
+      "explorer": "https://etherscan.io",
+      "nativeCurrency": "ETH",
+      "wrappedNative": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+    },
+    "arbitrum": {
+      "chainId": 42161,
+      "name": "Arbitrum One",
+      "explorer": "https://arbiscan.io",
+      "nativeCurrency": "ETH",
+      "wrappedNative": "0x82af49447d8a07e3bd95bd0d56f35241523fbab1"
+    },
+    "avalanche": {
+      "chainId": 43114,
+      "name": "Avalanche C-Chain",
+      "explorer": "https://snowtrace.io",
+      "nativeCurrency": "AVAX",
+      "wrappedNative": "0xb31f66aa3c1e785363f0875a1b74e27b85fd66c7"
+    },
+    "solana": {
+      "chainId": null,
+      "name": "Solana",
+      "explorer": "https://solscan.io",
+      "nativeCurrency": "SOL",
+      "wrappedNative": null
+    }
+  },
+  "contracts": [
+    {
+      "chain": "bsc",
+      "chainId": 56,
+      "key": "marcoToken",
+      "label": "MARCO token",
+      "address": "0x963556de0eb8138E97A85F0A86eE0acD159D210b",
+      "role": "token",
+      "status": "onchain-confirmed",
+      "checks": "Bytecode present (eth_getCode via public RPC); name()=MELEGA, symbol()=MARCO, totalSupply()=1,000,000,000",
+      "explorerUrl": "https://bscscan.com/address/0x963556de0eb8138E97A85F0A86eE0acD159D210b",
+      "note": null
+    },
+    {
+      "chain": "bsc",
+      "chainId": 56,
+      "key": "router",
+      "label": "MelegaSwap V2 Router",
+      "address": "0xc25033218D181b27D4a2944Fbb04FC055da4EAB3",
+      "role": "dex-router",
+      "status": "onchain-confirmed",
+      "checks": "Bytecode present (eth_getCode via public RPC); factory() returns the factory below; WETH() returns WBNB",
+      "explorerUrl": "https://bscscan.com/address/0xc25033218D181b27D4a2944Fbb04FC055da4EAB3",
+      "note": null
+    },
+    {
+      "chain": "bsc",
+      "chainId": 56,
+      "key": "factory",
+      "label": "MelegaSwap V2 Factory",
+      "address": "0xb7E5848e1d0CB457f2026670fCb9BbdB7e9E039C",
+      "role": "dex-factory",
+      "status": "onchain-confirmed",
+      "checks": "Bytecode present (eth_getCode via public RPC); allPairsLength()=517",
+      "explorerUrl": "https://bscscan.com/address/0xb7E5848e1d0CB457f2026670fCb9BbdB7e9E039C",
+      "note": null
+    },
+    {
+      "chain": "bsc",
+      "chainId": 56,
+      "key": "createTokenFactory",
+      "label": "Create Token Factory v1",
+      "address": "0x6DbB5d7162842dA94ef9172AedC8D148d203d311",
+      "role": "token-factory",
+      "status": "onchain-confirmed",
+      "checks": "Bytecode present (eth_getCode via public RPC)",
+      "explorerUrl": "https://bscscan.com/address/0x6DbB5d7162842dA94ef9172AedC8D148d203d311",
+      "note": null
+    },
+    {
+      "chain": "bsc",
+      "chainId": 56,
+      "key": "liquidityBuildingFactory",
+      "label": "Liquidity Building Factory",
+      "address": "0xB9f3e3020141157C215902acC1fDF65e49bE4e82",
+      "role": "liquidity-factory",
+      "status": "onchain-confirmed",
+      "checks": "Bytecode present (eth_getCode via public RPC)",
+      "explorerUrl": "https://bscscan.com/address/0xB9f3e3020141157C215902acC1fDF65e49bE4e82",
+      "note": null
+    },
+    {
+      "chain": "bsc",
+      "chainId": 56,
+      "key": "marcoLayerZeroAdapter",
+      "label": "MARCO LayerZero adapter",
+      "address": "0xC92B49ddF9312cbfc01Ad397963dF915C7a2399E",
+      "role": "bridge-adapter",
+      "status": "onchain-confirmed",
+      "checks": "Bytecode present (eth_getCode via public RPC)",
+      "explorerUrl": "https://bscscan.com/address/0xC92B49ddF9312cbfc01Ad397963dF915C7a2399E",
+      "note": null
+    },
+    {
+      "chain": "base",
+      "chainId": 8453,
+      "key": "router",
+      "label": "MelegaSwap V2 Router",
+      "address": "0x1B30D21354a082EeBC66c4C5E56320759f7994e5",
+      "role": "dex-router",
+      "status": "onchain-confirmed",
+      "checks": "Bytecode present (eth_getCode via public RPC); factory() returns the factory below; WETH() returns WETH",
+      "explorerUrl": "https://basescan.org/address/0x1B30D21354a082EeBC66c4C5E56320759f7994e5",
+      "note": null
+    },
+    {
+      "chain": "base",
+      "chainId": 8453,
+      "key": "factory",
+      "label": "MelegaSwap V2 Factory",
+      "address": "0x78fA7Fa39CF6544DD9768A75d8Ad8C45854aE530",
+      "role": "dex-factory",
+      "status": "onchain-confirmed",
+      "checks": "Bytecode present (eth_getCode via public RPC); allPairsLength()=46",
+      "explorerUrl": "https://basescan.org/address/0x78fA7Fa39CF6544DD9768A75d8Ad8C45854aE530",
+      "note": null
+    },
+    {
+      "chain": "base",
+      "chainId": 8453,
+      "key": "marcoToken",
+      "label": "MARCO token (MelegaSwap token list)",
+      "address": "0x56e46bE7714550A4Cb7bD0863BaB2680c099d8d7",
+      "role": "token",
+      "status": "onchain-confirmed",
+      "checks": "Bytecode present (eth_getCode via public RPC); name()=MELEGA, symbol()=MARCO, totalSupply()=10,000,000",
+      "explorerUrl": "https://basescan.org/address/0x56e46bE7714550A4Cb7bD0863BaB2680c099d8d7",
+      "note": null
+    },
+    {
+      "chain": "base",
+      "chainId": 8453,
+      "key": "marcoOft",
+      "label": "MARCO OFT (LayerZero)",
+      "address": "0xC92B49ddF9312cbfc01Ad397963dF915C7a2399E",
+      "role": "bridge-token",
+      "status": "onchain-confirmed",
+      "checks": "Bytecode present (eth_getCode via public RPC); symbol()=MARCO; totalSupply()=0 at check time",
+      "explorerUrl": "https://basescan.org/address/0xC92B49ddF9312cbfc01Ad397963dF915C7a2399E",
+      "note": "Same address as the BNB Smart Chain adapter."
+    },
+    {
+      "chain": "polygon",
+      "chainId": 137,
+      "key": "router",
+      "label": "MelegaSwap V2 Router",
+      "address": "0x64935e2A3d8F3840445fB2DdF37FBBfc3b292EFe",
+      "role": "dex-router",
+      "status": "explorer-verified",
+      "checks": "Explorer: \"Source Code Verified, Exact Match\", contract DEXRouter; factory() returns the factory below",
+      "explorerUrl": "https://polygonscan.com/address/0x64935e2A3d8F3840445fB2DdF37FBBfc3b292EFe",
+      "note": null
+    },
+    {
+      "chain": "polygon",
+      "chainId": 137,
+      "key": "factory",
+      "label": "MelegaSwap V2 Factory",
+      "address": "0x2541DBEa199a22501D75EA141627776Bd4EefC80",
+      "role": "dex-factory",
+      "status": "onchain-confirmed",
+      "checks": "Bytecode present (eth_getCode via public RPC); allPairsLength()=50",
+      "explorerUrl": "https://polygonscan.com/address/0x2541DBEa199a22501D75EA141627776Bd4EefC80",
+      "note": null
+    },
+    {
+      "chain": "polygon",
+      "chainId": 137,
+      "key": "marcoToken",
+      "label": "MARCO token",
+      "address": "0xD3e28c74177B812d1543A406aD1A97ee3C398AC2",
+      "role": "token",
+      "status": "explorer-verified",
+      "checks": "Explorer: \"Source Code Verified, Exact Match\", contract SimpleToken; name()=MELEGA, symbol()=MARCO, totalSupply()=10,000,000",
+      "explorerUrl": "https://polygonscan.com/address/0xD3e28c74177B812d1543A406aD1A97ee3C398AC2",
+      "note": null
+    },
+    {
+      "chain": "ethereum",
+      "chainId": 1,
+      "key": "router",
+      "label": "MelegaSwap V2 Router",
+      "address": "0xFF8EBf8edf1C533A02d066f852788773BdCD631C",
+      "role": "dex-router",
+      "status": "onchain-confirmed",
+      "checks": "Bytecode present (eth_getCode via public RPC); factory() returns the factory below",
+      "explorerUrl": "https://etherscan.io/address/0xFF8EBf8edf1C533A02d066f852788773BdCD631C",
+      "note": null
+    },
+    {
+      "chain": "ethereum",
+      "chainId": 1,
+      "key": "factory",
+      "label": "MelegaSwap V2 Factory",
+      "address": "0x149EE9245E5eD52a89Ea777d19AD3A5D87873680",
+      "role": "dex-factory",
+      "status": "explorer-verified",
+      "checks": "Explorer: \"Source Code Verified, Exact Match\", contract DEXFactory; allPairsLength()=6",
+      "explorerUrl": "https://etherscan.io/address/0x149EE9245E5eD52a89Ea777d19AD3A5D87873680",
+      "note": null
+    },
+    {
+      "chain": "arbitrum",
+      "chainId": 42161,
+      "key": "router",
+      "label": "MelegaSwap V2 Router",
+      "address": "0x149ee9245e5ed52a89ea777d19ad3a5d87873680",
+      "role": "dex-router",
+      "status": "onchain-confirmed",
+      "checks": "Bytecode present (eth_getCode via public RPC); factory() returns the factory below",
+      "explorerUrl": "https://arbiscan.io/address/0x149ee9245e5ed52a89ea777d19ad3a5d87873680",
+      "note": null
+    },
+    {
+      "chain": "arbitrum",
+      "chainId": 42161,
+      "key": "factory",
+      "label": "MelegaSwap V2 Factory",
+      "address": "0x816ddf4e751dfe6a5e65837f721c5fd971108ede",
+      "role": "dex-factory",
+      "status": "onchain-confirmed",
+      "checks": "Bytecode present (eth_getCode via public RPC); allPairsLength()=0 at check time",
+      "explorerUrl": "https://arbiscan.io/address/0x816ddf4e751dfe6a5e65837f721c5fd971108ede",
+      "note": null
+    },
+    {
+      "chain": "avalanche",
+      "chainId": 43114,
+      "key": "router",
+      "label": "MelegaSwap V2 Router",
+      "address": "0x5A38b0B75C2E199fD8098710594115A35ABb6c7F",
+      "role": "dex-router",
+      "status": "onchain-confirmed",
+      "checks": "Bytecode present (eth_getCode via public RPC); factory() returns the factory below",
+      "explorerUrl": "https://snowtrace.io/address/0x5A38b0B75C2E199fD8098710594115A35ABb6c7F",
+      "note": null
+    },
+    {
+      "chain": "avalanche",
+      "chainId": 43114,
+      "key": "factory",
+      "label": "MelegaSwap V2 Factory",
+      "address": "0xFF8EBf8edf1C533A02d066f852788773BdCD631C",
+      "role": "dex-factory",
+      "status": "onchain-confirmed",
+      "checks": "Bytecode present (eth_getCode via public RPC); allPairsLength()=0 at check time",
+      "explorerUrl": "https://snowtrace.io/address/0xFF8EBf8edf1C533A02d066f852788773BdCD631C",
+      "note": null
+    },
+    {
+      "chain": "solana",
+      "chainId": null,
+      "key": "marcoMintOft",
+      "label": "MARCO mint (LayerZero OFT)",
+      "address": "AtiJdvBNZQgo2y7H35822sH39Ygnsa9rKNa6jChonm2V",
+      "role": "token",
+      "status": "onchain-confirmed",
+      "checks": "Explorer token page loads: MARCO (MARCO), 9 decimals",
+      "explorerUrl": "https://solscan.io/token/AtiJdvBNZQgo2y7H35822sH39Ygnsa9rKNa6jChonm2V",
+      "note": null
+    },
+    {
+      "chain": "solana",
+      "chainId": null,
+      "key": "marcoMint",
+      "label": "MARCO mint (MELEGA)",
+      "address": "6SWgjmuTyPAcYYU77Mzf1gE6QA7ZcZsbsfiThz2cW1VF",
+      "role": "token",
+      "status": "onchain-confirmed",
+      "checks": "Explorer token page loads: MELEGA (MARCO), 9 decimals",
+      "explorerUrl": "https://solscan.io/token/6SWgjmuTyPAcYYU77Mzf1gE6QA7ZcZsbsfiThz2cW1VF",
+      "note": null
+    }
+  ]
+}
