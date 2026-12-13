@@ -50,6 +50,20 @@
       "explorer": "https://solscan.io",
       "nativeCurrency": "SOL",
       "wrappedNative": null
+    },
+    "robinhood": {
+      "chainId": 4663,
+      "name": "Robinhood Chain",
+      "explorer": "https://robinhoodchain.blockscout.com",
+      "nativeCurrency": "ETH",
+      "wrappedNative": null
+    },
+    "arc": {
+      "chainId": 5042,
+      "name": "Arc",
+      "explorer": "https://arc-scan.org",
+      "nativeCurrency": "USDC",
+      "wrappedNative": null
     }
   },
   "contracts": [
@@ -69,7 +83,14 @@
         "sourcify": "match",
         "contractName": "StandardToken",
         "compiler": "0.8.7+commit.e28d00a7"
-      }
+      },
+      "deploymentStatus": "canonical",
+      "deploymentNote": "Canonical MARCO deployment: listed on marco.melega.ai, CoinMarketCap and CoinGecko.",
+      "deploymentSources": [
+        "https://marco.melega.ai/token",
+        "https://coinmarketcap.com/currencies/melega/",
+        "https://www.coingecko.com/en/coins/melega"
+      ]
     },
     {
       "chain": "bsc",
@@ -159,7 +180,10 @@
         "sourcify": "not found",
         "contractName": null,
         "compiler": null
-      }
+      },
+      "deploymentStatus": "legacy-test-deployment",
+      "deploymentNote": "Legacy (test deployment): LayerZero adapter not listed on marco.melega.ai, CoinMarketCap or CoinGecko. The bridge page shows the route authority currently in use.",
+      "deploymentSources": null
     },
     {
       "chain": "base",
@@ -213,7 +237,10 @@
         "sourcify": "exact match",
         "contractName": "DefiV3Token",
         "compiler": "0.8.17+commit.8df45f5f"
-      }
+      },
+      "deploymentStatus": "legacy-test-deployment",
+      "deploymentNote": "Legacy (test deployment): not listed on marco.melega.ai, CoinMarketCap or CoinGecko. Do not use it as MARCO.",
+      "deploymentSources": null
     },
     {
       "chain": "base",
@@ -231,7 +258,10 @@
         "sourcify": "not found",
         "contractName": null,
         "compiler": null
-      }
+      },
+      "deploymentStatus": "legacy-test-deployment",
+      "deploymentNote": "Legacy (test deployment): LayerZero OFT not listed on marco.melega.ai, CoinMarketCap or CoinGecko.",
+      "deploymentSources": null
     },
     {
       "chain": "polygon",
@@ -285,7 +315,10 @@
         "sourcify": "not found",
         "contractName": "SimpleToken",
         "compiler": null
-      }
+      },
+      "deploymentStatus": "legacy-test-deployment",
+      "deploymentNote": "Legacy (test deployment): not listed on marco.melega.ai, CoinMarketCap or CoinGecko. Do not use it as MARCO.",
+      "deploymentSources": null
     },
     {
       "chain": "ethereum",
@@ -411,7 +444,10 @@
         "sourcify": "n/a",
         "contractName": null,
         "compiler": null
-      }
+      },
+      "deploymentStatus": "legacy-test-deployment",
+      "deploymentNote": "Legacy (test deployment): not listed on marco.melega.ai, CoinMarketCap or CoinGecko. Do not use it as MARCO.",
+      "deploymentSources": null
     },
     {
       "chain": "solana",
@@ -429,7 +465,112 @@
         "sourcify": "n/a",
         "contractName": null,
         "compiler": null
-      }
+      },
+      "deploymentStatus": "canonical",
+      "deploymentNote": "Canonical MARCO deployment: listed on marco.melega.ai, CoinMarketCap and CoinGecko.",
+      "deploymentSources": [
+        "https://marco.melega.ai/token",
+        "https://coinmarketcap.com/currencies/melega/",
+        "https://www.coingecko.com/en/coins/melega"
+      ]
+    },
+    {
+      "chain": "base",
+      "chainId": 8453,
+      "key": "marcoTokenCanonical",
+      "label": "MARCO token",
+      "address": "0xa2c8b941542AE0599774D1661CB7B773BC0e79C7",
+      "role": "token",
+      "status": "onchain-confirmed",
+      "checks": "Bytecode present (eth_call via public RPC); name()=MELEGA, symbol()=MARCO, totalSupply()=0 at check time",
+      "explorerUrl": "https://basescan.org/token/0xa2c8b941542AE0599774D1661CB7B773BC0e79C7",
+      "note": null,
+      "sourceVerification": {
+        "explorer": "Explorer source verification not checked",
+        "sourcify": "not checked",
+        "contractName": null,
+        "compiler": null
+      },
+      "deploymentStatus": "canonical-pending-tracker-listing",
+      "deploymentNote": "Listed as the Base MARCO token on marco.melega.ai (and on its bridge page). CoinMarketCap and CoinGecko do not list a Base contract for MARCO yet.",
+      "deploymentSources": [
+        "https://marco.melega.ai/token"
+      ]
+    },
+    {
+      "chain": "polygon",
+      "chainId": 137,
+      "key": "marcoTokenCanonical",
+      "label": "MARCO token",
+      "address": "0xF31A621A0e75d90fdA320EeE52956D718Fa34615",
+      "role": "token",
+      "status": "onchain-confirmed",
+      "checks": "Bytecode present (eth_call via public RPC); name()=MELEGA, symbol()=MARCO, totalSupply()=22,660,129.237334",
+      "explorerUrl": "https://polygonscan.com/token/0xF31A621A0e75d90fdA320EeE52956D718Fa34615",
+      "note": null,
+      "sourceVerification": {
+        "explorer": "Explorer source verification not checked",
+        "sourcify": "not checked",
+        "contractName": null,
+        "compiler": null
+      },
+      "deploymentStatus": "canonical",
+      "deploymentNote": "Canonical MARCO deployment: listed on marco.melega.ai, CoinMarketCap and CoinGecko.",
+      "deploymentSources": [
+        "https://marco.melega.ai/token",
+        "https://coinmarketcap.com/currencies/melega/",
+        "https://www.coingecko.com/en/coins/melega"
+      ]
+    },
+    {
+      "chain": "robinhood",
+      "chainId": 4663,
+      "key": "marcoToken",
+      "label": "MARCO token",
+      "address": "0x803925DacEcCc32343cdac0C731dB07a1A384bFB",
+      "role": "token",
+      "status": "onchain-confirmed",
+      "checks": "Bytecode present (eth_call via public RPC); name()=MELEGA, symbol()=MARCO, totalSupply()=22,480,949.178702",
+      "explorerUrl": "https://robinhoodchain.blockscout.com/token/0x803925DacEcCc32343cdac0C731dB07a1A384bFB",
+      "note": null,
+      "sourceVerification": {
+        "explorer": "Explorer source verification not checked",
+        "sourcify": "not checked",
+        "contractName": null,
+        "compiler": null
+      },
+      "deploymentStatus": "canonical",
+      "deploymentNote": "Canonical MARCO deployment: listed on marco.melega.ai, CoinMarketCap and CoinGecko.",
+      "deploymentSources": [
+        "https://marco.melega.ai/token",
+        "https://coinmarketcap.com/currencies/melega/",
+        "https://www.coingecko.com/en/coins/melega"
+      ]
+    },
+    {
+      "chain": "arc",
+      "chainId": 5042,
+      "key": "marcoToken",
+      "label": "MARCO token",
+      "address": "0x30Eb6f2878f60Ba0eD6418BFE7CAdCd0F475A265",
+      "role": "token",
+      "status": "listed-by-sources",
+      "checks": "Listed by marco.melega.ai, CoinMarketCap and CoinGecko. On-chain read not performed in this check (public RPC unavailable).",
+      "explorerUrl": "https://arc-scan.org/token/0x30Eb6f2878f60Ba0eD6418BFE7CAdCd0F475A265",
+      "note": null,
+      "sourceVerification": {
+        "explorer": "Explorer source verification not checked",
+        "sourcify": "not checked",
+        "contractName": null,
+        "compiler": null
+      },
+      "deploymentStatus": "canonical",
+      "deploymentNote": "Canonical MARCO deployment: listed on marco.melega.ai, CoinMarketCap and CoinGecko.",
+      "deploymentSources": [
+        "https://marco.melega.ai/token",
+        "https://coinmarketcap.com/currencies/melega/",
+        "https://www.coingecko.com/en/coins/melega"
+      ]
     }
   ]
 }
