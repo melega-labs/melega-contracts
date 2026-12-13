@@ -60,10 +60,16 @@
       "label": "MARCO token",
       "address": "0x963556de0eb8138E97A85F0A86eE0acD159D210b",
       "role": "token",
-      "status": "onchain-confirmed",
+      "status": "sourcify-verified",
       "checks": "Bytecode present (eth_getCode via public RPC); name()=MELEGA, symbol()=MARCO, totalSupply()=1,000,000,000",
       "explorerUrl": "https://bscscan.com/address/0x963556de0eb8138E97A85F0A86eE0acD159D210b",
-      "note": null
+      "note": null,
+      "sourceVerification": {
+        "explorer": "BscScan: page not readable by automated check (Cloudflare challenge)",
+        "sourcify": "match",
+        "contractName": "StandardToken",
+        "compiler": "0.8.7+commit.e28d00a7"
+      }
     },
     {
       "chain": "bsc",
@@ -72,10 +78,16 @@
       "label": "MelegaSwap V2 Router",
       "address": "0xc25033218D181b27D4a2944Fbb04FC055da4EAB3",
       "role": "dex-router",
-      "status": "onchain-confirmed",
+      "status": "sourcify-verified",
       "checks": "Bytecode present (eth_getCode via public RPC); factory() returns the factory below; WETH() returns WBNB",
       "explorerUrl": "https://bscscan.com/address/0xc25033218D181b27D4a2944Fbb04FC055da4EAB3",
-      "note": null
+      "note": null,
+      "sourceVerification": {
+        "explorer": "BscScan: page not readable by automated check (Cloudflare challenge)",
+        "sourcify": "exact match",
+        "contractName": "DEXRouter",
+        "compiler": "0.6.6+commit.6c089d02"
+      }
     },
     {
       "chain": "bsc",
@@ -84,10 +96,16 @@
       "label": "MelegaSwap V2 Factory",
       "address": "0xb7E5848e1d0CB457f2026670fCb9BbdB7e9E039C",
       "role": "dex-factory",
-      "status": "onchain-confirmed",
+      "status": "sourcify-verified",
       "checks": "Bytecode present (eth_getCode via public RPC); allPairsLength()=517",
       "explorerUrl": "https://bscscan.com/address/0xb7E5848e1d0CB457f2026670fCb9BbdB7e9E039C",
-      "note": null
+      "note": null,
+      "sourceVerification": {
+        "explorer": "BscScan: page not readable by automated check (Cloudflare challenge)",
+        "sourcify": "exact match",
+        "contractName": "DEXFactory",
+        "compiler": "0.5.16+commit.9c3226ce"
+      }
     },
     {
       "chain": "bsc",
@@ -99,7 +117,13 @@
       "status": "onchain-confirmed",
       "checks": "Bytecode present (eth_getCode via public RPC)",
       "explorerUrl": "https://bscscan.com/address/0x6DbB5d7162842dA94ef9172AedC8D148d203d311",
-      "note": null
+      "note": null,
+      "sourceVerification": {
+        "explorer": "BscScan: page not readable by automated check (Cloudflare challenge)",
+        "sourcify": "not found",
+        "contractName": null,
+        "compiler": null
+      }
     },
     {
       "chain": "bsc",
@@ -111,7 +135,13 @@
       "status": "onchain-confirmed",
       "checks": "Bytecode present (eth_getCode via public RPC)",
       "explorerUrl": "https://bscscan.com/address/0xB9f3e3020141157C215902acC1fDF65e49bE4e82",
-      "note": null
+      "note": null,
+      "sourceVerification": {
+        "explorer": "BscScan: page not readable by automated check (Cloudflare challenge)",
+        "sourcify": "not found",
+        "contractName": null,
+        "compiler": null
+      }
     },
     {
       "chain": "bsc",
@@ -123,7 +153,13 @@
       "status": "onchain-confirmed",
       "checks": "Bytecode present (eth_getCode via public RPC)",
       "explorerUrl": "https://bscscan.com/address/0xC92B49ddF9312cbfc01Ad397963dF915C7a2399E",
-      "note": null
+      "note": null,
+      "sourceVerification": {
+        "explorer": "BscScan: page not readable by automated check (Cloudflare challenge)",
+        "sourcify": "not found",
+        "contractName": null,
+        "compiler": null
+      }
     },
     {
       "chain": "base",
@@ -132,10 +168,16 @@
       "label": "MelegaSwap V2 Router",
       "address": "0x1B30D21354a082EeBC66c4C5E56320759f7994e5",
       "role": "dex-router",
-      "status": "onchain-confirmed",
+      "status": "explorer-verified",
       "checks": "Bytecode present (eth_getCode via public RPC); factory() returns the factory below; WETH() returns WETH",
       "explorerUrl": "https://basescan.org/address/0x1B30D21354a082EeBC66c4C5E56320759f7994e5",
-      "note": null
+      "note": null,
+      "sourceVerification": {
+        "explorer": "Basescan: Source Code Verified (Exact Match)",
+        "sourcify": "match",
+        "contractName": "DEXRouter",
+        "compiler": "0.6.6+commit.6c089d02"
+      }
     },
     {
       "chain": "base",
@@ -144,10 +186,16 @@
       "label": "MelegaSwap V2 Factory",
       "address": "0x78fA7Fa39CF6544DD9768A75d8Ad8C45854aE530",
       "role": "dex-factory",
-      "status": "onchain-confirmed",
+      "status": "explorer-verified",
       "checks": "Bytecode present (eth_getCode via public RPC); allPairsLength()=46",
       "explorerUrl": "https://basescan.org/address/0x78fA7Fa39CF6544DD9768A75d8Ad8C45854aE530",
-      "note": null
+      "note": null,
+      "sourceVerification": {
+        "explorer": "Basescan: Source Code Verified (Exact Match)",
+        "sourcify": "match",
+        "contractName": "DEXFactory",
+        "compiler": "0.5.16+commit.9c3226ce"
+      }
     },
     {
       "chain": "base",
@@ -156,10 +204,16 @@
       "label": "MARCO token (MelegaSwap token list)",
       "address": "0x56e46bE7714550A4Cb7bD0863BaB2680c099d8d7",
       "role": "token",
-      "status": "onchain-confirmed",
+      "status": "explorer-verified",
       "checks": "Bytecode present (eth_getCode via public RPC); name()=MELEGA, symbol()=MARCO, totalSupply()=10,000,000",
       "explorerUrl": "https://basescan.org/address/0x56e46bE7714550A4Cb7bD0863BaB2680c099d8d7",
-      "note": null
+      "note": null,
+      "sourceVerification": {
+        "explorer": "Basescan: Exact Match",
+        "sourcify": "exact match",
+        "contractName": "DefiV3Token",
+        "compiler": "0.8.17+commit.8df45f5f"
+      }
     },
     {
       "chain": "base",
@@ -171,7 +225,13 @@
       "status": "onchain-confirmed",
       "checks": "Bytecode present (eth_getCode via public RPC); symbol()=MARCO; totalSupply()=0 at check time",
       "explorerUrl": "https://basescan.org/address/0xC92B49ddF9312cbfc01Ad397963dF915C7a2399E",
-      "note": "Same address as the BNB Smart Chain adapter."
+      "note": "Same address as the BNB Smart Chain adapter.",
+      "sourceVerification": {
+        "explorer": "Basescan: not verified (only a cross-chain Similar Match suggestion)",
+        "sourcify": "not found",
+        "contractName": null,
+        "compiler": null
+      }
     },
     {
       "chain": "polygon",
@@ -183,7 +243,13 @@
       "status": "explorer-verified",
       "checks": "Explorer: \"Source Code Verified, Exact Match\", contract DEXRouter; factory() returns the factory below",
       "explorerUrl": "https://polygonscan.com/address/0x64935e2A3d8F3840445fB2DdF37FBBfc3b292EFe",
-      "note": null
+      "note": null,
+      "sourceVerification": {
+        "explorer": "Polygonscan: Source Code Verified (Exact Match)",
+        "sourcify": "exact match",
+        "contractName": "DEXRouter",
+        "compiler": "0.6.6+commit.6c089d02"
+      }
     },
     {
       "chain": "polygon",
@@ -192,10 +258,16 @@
       "label": "MelegaSwap V2 Factory",
       "address": "0x2541DBEa199a22501D75EA141627776Bd4EefC80",
       "role": "dex-factory",
-      "status": "onchain-confirmed",
+      "status": "explorer-verified",
       "checks": "Bytecode present (eth_getCode via public RPC); allPairsLength()=50",
       "explorerUrl": "https://polygonscan.com/address/0x2541DBEa199a22501D75EA141627776Bd4EefC80",
-      "note": null
+      "note": null,
+      "sourceVerification": {
+        "explorer": "Polygonscan: Source Code Verified (Exact Match)",
+        "sourcify": "exact match",
+        "contractName": "DEXFactory",
+        "compiler": "0.5.16+commit.9c3226ce"
+      }
     },
     {
       "chain": "polygon",
@@ -207,7 +279,13 @@
       "status": "explorer-verified",
       "checks": "Explorer: \"Source Code Verified, Exact Match\", contract SimpleToken; name()=MELEGA, symbol()=MARCO, totalSupply()=10,000,000",
       "explorerUrl": "https://polygonscan.com/address/0xD3e28c74177B812d1543A406aD1A97ee3C398AC2",
-      "note": null
+      "note": null,
+      "sourceVerification": {
+        "explorer": "Polygonscan: Source Code Verified (Exact Match)",
+        "sourcify": "not found",
+        "contractName": "SimpleToken",
+        "compiler": null
+      }
     },
     {
       "chain": "ethereum",
@@ -216,10 +294,16 @@
       "label": "MelegaSwap V2 Router",
       "address": "0xFF8EBf8edf1C533A02d066f852788773BdCD631C",
       "role": "dex-router",
-      "status": "onchain-confirmed",
+      "status": "explorer-verified",
       "checks": "Bytecode present (eth_getCode via public RPC); factory() returns the factory below",
       "explorerUrl": "https://etherscan.io/address/0xFF8EBf8edf1C533A02d066f852788773BdCD631C",
-      "note": null
+      "note": null,
+      "sourceVerification": {
+        "explorer": "Etherscan: Source Code Verified (Exact Match)",
+        "sourcify": "exact match",
+        "contractName": "DEXRouter",
+        "compiler": "0.6.6+commit.6c089d02"
+      }
     },
     {
       "chain": "ethereum",
@@ -231,7 +315,13 @@
       "status": "explorer-verified",
       "checks": "Explorer: \"Source Code Verified, Exact Match\", contract DEXFactory; allPairsLength()=6",
       "explorerUrl": "https://etherscan.io/address/0x149EE9245E5eD52a89Ea777d19AD3A5D87873680",
-      "note": null
+      "note": null,
+      "sourceVerification": {
+        "explorer": "Etherscan: Source Code Verified (Exact Match)",
+        "sourcify": "exact match",
+        "contractName": "DEXFactory",
+        "compiler": "0.5.16+commit.9c3226ce"
+      }
     },
     {
       "chain": "arbitrum",
@@ -240,10 +330,16 @@
       "label": "MelegaSwap V2 Router",
       "address": "0x149ee9245e5ed52a89ea777d19ad3a5d87873680",
       "role": "dex-router",
-      "status": "onchain-confirmed",
+      "status": "sourcify-verified",
       "checks": "Bytecode present (eth_getCode via public RPC); factory() returns the factory below",
       "explorerUrl": "https://arbiscan.io/address/0x149ee9245e5ed52a89ea777d19ad3a5d87873680",
-      "note": null
+      "note": null,
+      "sourceVerification": {
+        "explorer": "Arbiscan: page not readable by automated check (Cloudflare challenge)",
+        "sourcify": "exact match",
+        "contractName": "PancakeRouter",
+        "compiler": "0.6.6+commit.6c089d02"
+      }
     },
     {
       "chain": "arbitrum",
@@ -252,10 +348,16 @@
       "label": "MelegaSwap V2 Factory",
       "address": "0x816ddf4e751dfe6a5e65837f721c5fd971108ede",
       "role": "dex-factory",
-      "status": "onchain-confirmed",
+      "status": "sourcify-verified",
       "checks": "Bytecode present (eth_getCode via public RPC); allPairsLength()=0 at check time",
       "explorerUrl": "https://arbiscan.io/address/0x816ddf4e751dfe6a5e65837f721c5fd971108ede",
-      "note": null
+      "note": null,
+      "sourceVerification": {
+        "explorer": "Arbiscan: page not readable by automated check (Cloudflare challenge)",
+        "sourcify": "exact match",
+        "contractName": "DEXFactory",
+        "compiler": "0.5.16+commit.9c3226ce"
+      }
     },
     {
       "chain": "avalanche",
@@ -267,7 +369,13 @@
       "status": "onchain-confirmed",
       "checks": "Bytecode present (eth_getCode via public RPC); factory() returns the factory below",
       "explorerUrl": "https://snowtrace.io/address/0x5A38b0B75C2E199fD8098710594115A35ABb6c7F",
-      "note": null
+      "note": null,
+      "sourceVerification": {
+        "explorer": "Snowtrace (Routescan API): not verified",
+        "sourcify": "not found",
+        "contractName": null,
+        "compiler": null
+      }
     },
     {
       "chain": "avalanche",
@@ -276,10 +384,16 @@
       "label": "MelegaSwap V2 Factory",
       "address": "0xFF8EBf8edf1C533A02d066f852788773BdCD631C",
       "role": "dex-factory",
-      "status": "onchain-confirmed",
+      "status": "explorer-verified",
       "checks": "Bytecode present (eth_getCode via public RPC); allPairsLength()=0 at check time",
       "explorerUrl": "https://snowtrace.io/address/0xFF8EBf8edf1C533A02d066f852788773BdCD631C",
-      "note": null
+      "note": null,
+      "sourceVerification": {
+        "explorer": "Snowtrace (Routescan API): verified, DEXFactory",
+        "sourcify": "not found",
+        "contractName": "DEXFactory",
+        "compiler": null
+      }
     },
     {
       "chain": "solana",
@@ -291,7 +405,13 @@
       "status": "onchain-confirmed",
       "checks": "Explorer token page loads: MARCO (MARCO), 9 decimals",
       "explorerUrl": "https://solscan.io/token/AtiJdvBNZQgo2y7H35822sH39Ygnsa9rKNa6jChonm2V",
-      "note": null
+      "note": null,
+      "sourceVerification": {
+        "explorer": "Solscan: SPL token mint (no contract source to verify)",
+        "sourcify": "n/a",
+        "contractName": null,
+        "compiler": null
+      }
     },
     {
       "chain": "solana",
@@ -303,7 +423,13 @@
       "status": "onchain-confirmed",
       "checks": "Explorer token page loads: MELEGA (MARCO), 9 decimals",
       "explorerUrl": "https://solscan.io/token/6SWgjmuTyPAcYYU77Mzf1gE6QA7ZcZsbsfiThz2cW1VF",
-      "note": null
+      "note": null,
+      "sourceVerification": {
+        "explorer": "Solscan: SPL token mint (no contract source to verify)",
+        "sourcify": "n/a",
+        "contractName": null,
+        "compiler": null
+      }
     }
   ]
 }
