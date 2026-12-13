@@ -49,7 +49,7 @@ On-chain checks performed with public RPCs (`name()`, `symbol()`, `totalSupply()
 | BNB Smart Chain | `0x9635…210b` | MELEGA / MARCO | 1,000,000,000 | canonical |
 | Polygon | `0xF31A…4615` | MELEGA / MARCO | 22,660,129.237334 | canonical |
 | Robinhood Chain | `0x8039…4bFB` | MELEGA / MARCO | 22,480,949.178702 | canonical |
-| Base | `0xa2c8…79C7` | MELEGA / MARCO | 0 at check time | canonical, pending tracker listing |
+| Base | `0xa2c8…79C7` | MELEGA / MARCO | 0 at check time | official, pending a correct listing |
 | Arc | `0x30Eb…A265` | not read (public RPC unavailable) | n/a | canonical (listed by all three sources) |
 | Base | `0x56e4…d8d7` | MELEGA / MARCO | 10,000,000 | legacy |
 | Polygon | `0xD3e2…8AC2` | MELEGA / MARCO | 10,000,000 | legacy |

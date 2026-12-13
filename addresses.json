@@ -491,8 +491,8 @@
         "contractName": null,
         "compiler": null
       },
-      "deploymentStatus": "canonical-pending-tracker-listing",
-      "deploymentNote": "Listed as the Base MARCO token on marco.melega.ai (and on its bridge page). CoinMarketCap and CoinGecko do not list a Base contract for MARCO yet.",
+      "deploymentStatus": "official-pending-correct-listing",
+      "deploymentNote": "Official MARCO contract on Base (confirmed by the Founder). Listed on marco.melega.ai (and on its bridge page); pending a correct listing on CoinMarketCap and CoinGecko, which do not list a Base contract for MARCO yet. Not a legacy contract.",
       "deploymentSources": [
         "https://marco.melega.ai/token"
       ]

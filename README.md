@@ -23,7 +23,7 @@ The definitive MARCO token contracts are the ones listed on **[marco.melega.ai](
 | Arc | [`0x30Eb6f2878f60Ba0eD6418BFE7CAdCd0F475A265`](https://arc-scan.org/token/0x30Eb6f2878f60Ba0eD6418BFE7CAdCd0F475A265) | yes | yes | yes |
 | Base | [`0xa2c8b941542AE0599774D1661CB7B773BC0e79C7`](https://basescan.org/token/0xa2c8b941542AE0599774D1661CB7B773BC0e79C7) | yes | **not listed** | **not listed** |
 
-> **Open point (Base):** marco.melega.ai lists the Base address above, but CoinMarketCap and CoinGecko do not list any Base contract for MARCO yet. It is marked *canonical, pending tracker listing* until they do.
+> **Base:** `0xa2c8…79C7` is the **official** MARCO contract on Base, as confirmed by the Founder. It is listed on marco.melega.ai and is **pending a correct listing** on CoinMarketCap and CoinGecko, which do not list a Base contract for MARCO yet. It is not a legacy contract.
 
 **Legacy (test deployments), do not use as MARCO:** Base `0x56e4…d8d7`, Polygon `0xD3e2…8AC2`, the Solana OFT mint `AtiJdv…nm2V`, the LayerZero OFT on Base and the LayerZero adapter on BNB Smart Chain (`0xC92B…399E`). They are kept below for transparency only. Checked on 13 December 2026.
 
@@ -54,7 +54,7 @@ The definitive MARCO token contracts are the ones listed on **[marco.melega.ai](
 | MelegaSwap V2 Factory | `0x78fA7Fa39CF6544DD9768A75d8Ad8C45854aE530` | ✅ explorer-verified | [view](https://basescan.org/address/0x78fA7Fa39CF6544DD9768A75d8Ad8C45854aE530) |
 | MARCO token (**legacy, test deployment**) | `0x56e46bE7714550A4Cb7bD0863BaB2680c099d8d7` | ✅ explorer-verified | [view](https://basescan.org/address/0x56e46bE7714550A4Cb7bD0863BaB2680c099d8d7) |
 | MARCO OFT, LayerZero (**legacy, test deployment**) | `0xC92B49ddF9312cbfc01Ad397963dF915C7a2399E` | 🔎 on-chain confirmed | [view](https://basescan.org/address/0xC92B49ddF9312cbfc01Ad397963dF915C7a2399E) |
-| MARCO token (**canonical, pending tracker listing**) | `0xa2c8b941542AE0599774D1661CB7B773BC0e79C7` | 🔎 on-chain confirmed | [view](https://basescan.org/token/0xa2c8b941542AE0599774D1661CB7B773BC0e79C7) |
+| MARCO token (**official, pending a correct listing**) | `0xa2c8b941542AE0599774D1661CB7B773BC0e79C7` | 🔎 on-chain confirmed | [view](https://basescan.org/token/0xa2c8b941542AE0599774D1661CB7B773BC0e79C7) |
 
 ## Polygon (chain id 137)
 
